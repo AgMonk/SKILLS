@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "run_id": "20261220_213045",
+  "rounds_completed_total": 46,
+  "rounds_completed_this_run": 6,
+  "last_outcome": "no_material",
+  "last_materials_used": 0,
+  "updated_at": "2026-12-20T21:38:34",
+  "phase": 3,
+  "high4_exhausted": false,
+  "peq_exhausted": true
+}

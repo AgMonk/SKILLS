@@ -1,0 +1,18 @@
+[16:41:14] 操作窗口：hwnd=1903606 pid=5520
+[16:41:14] 装备类型顺序（23 种）：光学瞄具 → 全息瞄具 → 红点瞄具 → 夜战装备 → 消音器 → 备用瞄具 → 特殊配件 → 喉缩管 → 穿甲弹 → 状态弹 → 霰弹 → 高速弹 → 特殊穿甲弹 → 特殊弹匣 → 芯片 → 外骨骼 → 防弹插板 → 勋章 → 弹链箱 → 伪装披风 → 特殊人形 → 固定脚架 → 测距仪
+[16:41:14] 目标进度：已重置为 schema3 全类型滚动遍历进度（新 run_id，旧耗尽名称记录不再使用）。
+[16:41:14] 目标进度：从类型“光学瞄具”开始从头扫描。
+
+[错误] 等待画面超时：研发页面（当前识别分数={main:0.99, rd_page:-0.02, enhancement:0.08, target_list:0.09, material_list:-0.01, filter_modal:0.19, filter_panel:-0.01, warning:-0.01, overcap_warning:0.07, max_level:0.10}）
+Traceback (most recent call last):
+  File "D:\workspace\skills\SKILLS\gf1\装备强化\合并同名装备\merge_same_equipment.py", line 2181, in main
+    return run(args)
+           ^^^^^^^^^
+  File "D:\workspace\skills\SKILLS\gf1\装备强化\合并同名装备\merge_same_equipment.py", line 1970, in run
+    ui.navigate_to_enhancement()
+  File "D:\workspace\skills\SKILLS\gf1\装备强化\合并同名装备\merge_same_equipment.py", line 1263, in navigate_to_enhancement
+    self.wait_for(self.is_rd_page, 5.0, "研发页面")
+  File "D:\workspace\skills\SKILLS\gf1\装备强化\合并同名装备\merge_same_equipment.py", line 1199, in wait_for
+    raise RuntimeError(f"等待画面超时：{description}{score_info}")
+RuntimeError: 等待画面超时：研发页面（当前识别分数={main:0.99, rd_page:-0.02, enhancement:0.08, target_list:0.09, material_list:-0.01, filter_modal:0.19, filter_panel:-0.01, warning:-0.01, overcap_warning:0.07, max_level:0.10}）
+EXIT=1
